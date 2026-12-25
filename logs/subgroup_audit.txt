@@ -1,0 +1,47 @@
+=== OVERALL SUMMARY (5 SEEDS, OUT-OF-FOLD) ===
+  split_mode    model  acc_mean  acc_std  pr_auc_mean  pr_auc_std  brier_mean  brier_std
+group_ticket   logreg    0.8002   0.0000       0.8097      0.0000      0.1445     0.0000
+group_ticket       rf    0.8193   0.0036       0.8224      0.0037      0.1359     0.0003
+group_ticket sex_rule    0.7868   0.0000       0.6279      0.0000      0.1667     0.0000
+      random   logreg    0.7984   0.0026       0.8163      0.0037      0.1439     0.0013
+      random       rf    0.8263   0.0046       0.8445      0.0052      0.1299     0.0021
+      random sex_rule    0.7868   0.0000       0.6279      0.0000      0.1667     0.0000
+
+=== SUBGROUP AUDIT (Sex x Pclass, MEAN ACROSS SEEDS) ===
+  split_mode    model  subgroup   n  acc_mean  brier_mean
+group_ticket   logreg female_P1  94    0.9681      0.0394
+group_ticket   logreg female_P2  76    0.9211      0.0929
+group_ticket   logreg female_P3 144    0.6111      0.2395
+group_ticket   logreg   male_P1 122    0.5902      0.2406
+group_ticket   logreg   male_P2 108    0.8519      0.1270
+group_ticket   logreg   male_P3 347    0.8646      0.1165
+group_ticket       rf female_P1  94    0.9681      0.0368
+group_ticket       rf female_P2  76    0.9211      0.0885
+group_ticket       rf female_P3 144    0.6139      0.2412
+group_ticket       rf   male_P1 122    0.6344      0.2258
+group_ticket       rf   male_P2 108    0.9241      0.0936
+group_ticket       rf   male_P3 347    0.8744      0.1111
+group_ticket sex_rule female_P1  94    0.9681      0.0829
+group_ticket sex_rule female_P2  76    0.9211      0.1055
+group_ticket sex_rule female_P3 144    0.5000      0.3076
+group_ticket sex_rule   male_P1 122    0.6311      0.2648
+group_ticket sex_rule   male_P2 108    0.8426      0.1337
+group_ticket sex_rule   male_P3 347    0.8646      0.1201
+      random   logreg female_P1  94    0.9681      0.0384
+      random   logreg female_P2  76    0.9158      0.0909
+      random   logreg female_P3 144    0.5875      0.2373
+      random   logreg   male_P1 122    0.6066      0.2409
+      random   logreg   male_P2 108    0.8537      0.1267
+      random   logreg   male_P3 347    0.8646      0.1167
+      random       rf female_P1  94    0.9681      0.0324
+      random       rf female_P2  76    0.9211      0.0839
+      random       rf female_P3 144    0.6556      0.2238
+      random       rf   male_P1 122    0.6410      0.2282
+      random       rf   male_P2 108    0.9204      0.0914
+      random       rf   male_P3 347    0.8738      0.1049
+      random sex_rule female_P1  94    0.9681      0.0829
+      random sex_rule female_P2  76    0.9211      0.1055
+      random sex_rule female_P3 144    0.5000      0.3076
+      random sex_rule   male_P1 122    0.6311      0.2648
+      random sex_rule   male_P2 108    0.8426      0.1337
+      random sex_rule   male_P3 347    0.8646      0.1201
